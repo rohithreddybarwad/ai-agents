@@ -15,6 +15,14 @@ Two production agent systems I designed and operate with Claude. They run on a s
 - **Evidence over tool messages.** A blocker counts only once the page state or network log confirms it. A tool's return string alone is not enough, and that rule came out of many real false alarms.
 - **Every run leaves a ledger.** A tracker row, a staging queue, a QA report and a run summary, so anyone can audit what happened.
 
+## Requirements and limits
+- **Runs through Claude.** The job agent is a blueprint (`job-application-agent/SETUP_KIT.md`) that Claude turns into a scheduled pipeline. You need a Claude plan with scheduled tasks and folder access, plus a browser Claude can control that is signed in to your job boards.
+- **Some steps stay human.** Captchas, account creation, passwords and emailed codes are never automated. Those applications are filled as far as possible and left for you.
+- **Site terms.** LinkedIn and other job sites restrict automated activity. Keep volumes modest and read each site's terms; automated use can get an account restricted.
+- **The builders run anywhere** with Python 3.10+ and the packages in `requirements.txt`.
+
+New here? Start with the [FAQ](FAQ.md).
+
 ## Try it
 ```bash
 pip install -r requirements.txt
