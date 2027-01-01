@@ -1,0 +1,56 @@
+{
+ "company": "Example Co.",
+ "role": "Marketing Manager",
+ "title_line": "Lifecycle Marketing  |  Ecommerce Growth  |  Analytics",
+ "summary": "Marketing manager with 6+ years of experience. Replace this with a summary built only from verified facts in your own fact file.",
+ "experience": [
+  {
+   "title": "Marketing Manager",
+   "company_location": "Acme Goods, Toronto, ON",
+   "dates": "Jan 2023 - Present",
+   "summary_italic": "One-line scope of the role.",
+   "bullets": [
+    "Example achievement 1: accomplished X by doing Y, resulting in Z.",
+    "Example achievement 2: accomplished X by doing Y, resulting in Z.",
+    "Example achievement 3: accomplished X by doing Y, resulting in Z.",
+    "Example achievement 4: accomplished X by doing Y, resulting in Z.",
+    "Example achievement 5: accomplished X by doing Y, resulting in Z."
+   ]
+  },
+  {
+   "title": "Marketing Specialist",
+   "company_location": "Sample Agency, Calgary, AB",
+   "dates": "Jun 2019 - Dec 2022",
+   "summary_italic": "One-line scope of the role.",
+   "bullets": [
+    "Example achievement 1: accomplished X by doing Y, resulting in Z.",
+    "Example achievement 2: accomplished X by doing Y, resulting in Z.",
+    "Example achievement 3: accomplished X by doing Y, resulting in Z.",
+    "Example achievement 4: accomplished X by doing Y, resulting in Z."
+   ]
+  }
+ ],
+ "education": [
+  "MBA, Example University | 2017 - 2019",
+  "BSc, Example College | 2013 - 2017"
+ ],
+ "certifications": "Google Analytics (2025)  |  PMP (2024)",
+ "skills": "Lifecycle email  |  Shopify  |  GA4  |  Paid social  |  Project management",
+ "cover_letter": {
+  "date": "January 1, 2027",
+  "recipient": [
+   "Hiring Team",
+   "Example Co.",
+   "Remote"
+  ],
+  "re_line": "Re: Marketing Manager",
+  "salutation": "Dear Hiring Team,",
+  "paragraphs": [
+   "Opening paragraph tied to the company.",
+   "Evidence paragraph with a real, verified result.",
+   "Second evidence paragraph.",
+   "Honest gaps and close."
+  ],
+  "signoff": "Sincerely,"
+ }
+}
