@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "handle": "Your Name",
+  "site": ""
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "Operations",
+   "title": "Three checks before you *automate* a workflow",
+   "subtitle": "A quick framework"
+  },
+  {
+   "type": "point",
+   "kicker": "1",
+   "title": "Is the input stable?",
+   "body": "If the source data changes shape every week, **fix that first**."
+  },
+  {
+   "type": "stat",
+   "kicker": "Why it matters",
+   "stat": "3x",
+   "statlabel": "example figure",
+   "body": "Replace with a number you can source."
+  },
+  {
+   "type": "list",
+   "kicker": "Checklist",
+   "title": "Before you build",
+   "items": [
+    "**Owner** named",
+    "**Success metric** defined",
+    "**Human review** step kept"
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Automate the boring part, keep the judgment.",
+   "attribution": "Your Name"
+  },
+  {
+   "type": "cta",
+   "title": "Save this for your next build",
+   "body": "Which check do you skip most often?",
+   "cta": "Follow for more"
+  }
+ ]
+}
