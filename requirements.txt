@@ -1,0 +1,6 @@
+# Job application agent builders
+python-docx>=1.1
+fpdf2>=2.7
+# LinkedIn carousel builder
+weasyprint>=60
+pymupdf>=1.23
